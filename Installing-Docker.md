@@ -120,6 +120,3 @@ If a user has to be removed from the docker group, then the following command ca
 ```bash
 deluser <username> docker
 ```
-| < Previous | Next > |
-|:------ | -----------:|
-| [Introduction](./Introduction) | [                                              Using and Understanding Docker](./Using-and-Understanding-Docker)|
